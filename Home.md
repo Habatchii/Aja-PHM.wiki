@@ -1,6 +1,6 @@
 # Welcome to the Aja-PHM wiki!
 
-Aja-PHM is a virtual appliance supervisor for Cloudbursting Stock. Compatible with most VM applications, Aja-PHM is built inside of a Linux Mint desktop, with a Python core. 
+Aja-PHM is a virtual appliance supervisor for Cloudbursting Stock. Compatible with most VM applications, Aja-PHM is built inside of a Linux Mint desktop, with a Python-COLLADA core. 
 
 * For Aja PHM Specifications; go to...
 * For Aja PHM Technical Orders; go to...
