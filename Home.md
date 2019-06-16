@@ -1,4 +1,6 @@
 # Welcome to the Aja-PHM wiki!
 
+Aja-PHM is a virtual appliance server for Cloudbursting Stock. 
+
 * For Aja PHM; [Aja-PHM](https://github.com/Habatchii/Aja-PHM/wiki/Aja-PHM)...
 * For Aja Emecii; [Aja-Emecii](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Emecii)...
