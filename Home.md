@@ -11,4 +11,5 @@ Aja-PHM is a virtual appliance supervisor for Cloudbursting Stock. Compatible wi
 
 ***
 For additional content:
-# ![Miki at Renederosity](https://www.dropbox.com/h?preview=Miki2_QR_Droid.png)
+# ![Miki at Renederosity]
+# ![Semiconductors at Schematics]
