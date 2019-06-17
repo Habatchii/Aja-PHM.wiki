@@ -16,7 +16,7 @@ For additional content:
 * _Semiconductors at Schematics_
 * _Desktop Environment: LinuxMint/Cinnamon_
 * _Virtual HD: VirtualBox_
-* _Application Manager: Python_
+* _Application Manager: Python/PoserPython_ 
 * _Repository: Git_
 * _Testbed: KiCAD_
 * _Scripting: NClass_
