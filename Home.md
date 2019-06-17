@@ -11,11 +11,11 @@ Aja-PHM is a virtual appliance supervisor for Cloudbursting Stock. Compatible wi
 
 ***
 For additional content:
-* Miki at Renederosity
-* Semiconductors at Schematics
-* Desktop Environment: LinuxMint/Cinnamon
-* Virtual HD: VirtualBox
-* Application Manager: Python
-* Repository: Git
-* Testbed: KiCAD
-* Scripting: NClass
+* _Miki at Renederosity_
+* _Semiconductors at Schematics_
+* _Desktop Environment: LinuxMint/Cinnamon_
+* _Virtual HD: VirtualBox_
+* _Application Manager: Python_
+* _Repository: Git_
+* _Testbed: KiCAD_
+* _Scripting: NClass_
