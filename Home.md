@@ -8,7 +8,7 @@ Aja-PHM is a virtual appliance supervisor for Cloudbursting Stock. Compatible wi
 * For Aja PHM Parser Functions; go to [Aja Parser Functions](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Parser-Functions)
 * For Aja Library of Content; go to [Aja Library of Content](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Library-of-Content)
 * For Aja Emecii; [Aja-Emecii](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Emecii)...
-* For Aja Semiconductor and Embedded Systems: [Aja-Semicom]
+* For Aja Semiconductor and Embedded Systems: [Aja Semicom](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Semicom)
 
 
 ***
