@@ -4,3 +4,4 @@ Base Installations & Models
 * [LinuxMint; Cinnamon](https://blog.linuxmint.com/?p=3597)
 * [VirtualBox](https://www.virtualbox.org/)
 * [KiCAD](http://kicad-pcb.org/)
+* [NClass](https://sourceforge.net/projects/nclass/)
