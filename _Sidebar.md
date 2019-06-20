@@ -3,3 +3,4 @@ Base Installations & Models
 * [Schematics](https://www.schematics.com/)
 * [LinuxMint; Cinnamon](https://blog.linuxmint.com/?p=3597)
 * [VirtualBox](https://www.virtualbox.org/)
+* [KiCAD](http://kicad-pcb.org/)
