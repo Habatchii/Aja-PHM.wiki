@@ -6,8 +6,8 @@ Below is the specification outline for the application and it's methods as suppo
 
 ***
 **Aja Specifications Components**
-## Aja-PHM Shaping Function
-## Aja-PHM Texture Functions
+## Aja-PHM Schematic Function
+## Aja-PHM Textural Functions
 ## Aja-PHM Arithmetic Functions
 ## Aja-PHM Parser Functions
 ## Aja-PHM Library Functions
