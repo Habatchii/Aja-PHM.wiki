@@ -1,7 +1,7 @@
 # Welcome to the Aja-PHM wiki!!
 ![](https://www.dropbox.com/h?preview=Aja-PHM-Logo-ver2.1.png)
 
-Aja-PHM is a virtual appliance supervisor for Cloudbursting Stock. Compatible with most VM applications, Aja-PHM is built inside of a Linux Mint desktop, with a Python-COLLADA core. 
+Aja-PHM is a virtual appliance supervisor for Cloudbursting Stock. Compatible with most VM applications, Aja-PHM is built inside of a Linux Mint desktop, with a Python-COLLADA core. Aja-PHM requires the Superwikia 'S-Terminal', featuring its 'Nucleus' U/I interface.
 
 * For Aja PHM Specifications; go to [Aja Specifications](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Specifications)
 * For Aja PHM Technical Orders; go to [Aja-Technical Orders](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Technical-Orders)
