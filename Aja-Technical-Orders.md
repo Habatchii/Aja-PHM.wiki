@@ -1,7 +1,7 @@
 Aja-Technical Orders: Tokens and Technical Orders
 
 
-The Aja-Technical Orders includes the Synumeral Tokens. These tokens define synumemetry property sets and subsets of formula. They provide a correct challenge response (Pass or No Pass) for embarcation and disembarcation within any synumeral formula's beamology. 
+The Aja-Technical Orders includes the Synumeral Tokens which are used within the Nucleus syntax. These tokens define synumemetry property sets and subsets of formula. They provide a correct challenge response (Pass or No Pass) for embarcation and disembarcation within any synumeral formula's beamology. 
 
 
 
