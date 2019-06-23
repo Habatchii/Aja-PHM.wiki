@@ -1,1 +1,28 @@
 Aja-Technical Orders
+
+Standard Study Model: Tokens and Technical Orders
+Standard Study Model: Tokens and Technical Orders
+
+
+
+The Standard Study Model  includes the Synumeral Tokens. These tokens define synumemetry property sets and subsets of formula. They provide a correct challenge response (Pass or No Pass) for embarcation and disembarcation within any synumeral formula's beamology. 
+
+
+
+Technical orders are proofs compiled and canonized within the Standard Study Model
+
+Based upon Eusedat's Theorem, the token is used for all inline properties including:
+
+1) syntax tokens
+
+2) title block
+
+3) action attribution box
+
+4) psi brackets (embarcation)
+
+5) lambda brackets (disembarcation)
+
+6) equation box (elevator)
+
+7) symbol legend for Eusedat' Space
