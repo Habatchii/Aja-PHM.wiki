@@ -1,0 +1,108 @@
+Introduction to {{PAGENAME}} 
+
+==Boning Room Documentation==
+The '''Aja-PHM 'Boning Room'''' is an organized and executable (O/E) file user interface app suite for the creation of new (PHM) models and or the editing of their material files. The concept and virtualization of PHM files is based upon the skeletal structure and its flexible and versatile joint systems, which provide realistic rendering and animation. Typically, the Boning room is exclusively for PHM files, but exception may be used be codesmiths.
+
+==Room Manager Documentation==
+The '''Aja-PHM 'Room Manager'''' allows two or more suites to be open at once. This is very helpful when building complex scenes and also when merging smaller files into a scene. The Room Manager is even more useful when creating new backgrounds or theme textures, a feature similar to other proprietary graphics applications which generate layered and extensively detailed graphics for 3D content.
+
+==Aesthetic Room Documentation==
+The '''Aja-PHM 'Aesthetic Room'''' is the studio suite for physiognomy and shaping of PHM content. It allows for further manipulation and editing of completed boning projects and supports imports from other Aja-PHM rooms.  Below are the seven basic features and their file extension for the Superwikia Aja-PHM Aesthetic Room-
+
+#Spawn Extensions
+#TERO Builder Extensions
+#Attire Collection Extensions
+#Pose Extensions
+#Loadable Hair Salon Extensions
+#Enhancement Extensions
+#Setup Extensions
+
+{| border="1" cellpadding="2"	
+|-
+|*[[Setup (.set) ]] || *'''Shaping''' (or setup) is a codesmith scripting feature for manipulating Superwikia Alpha 3D content and material files, with emphasis on PHM files and documents. The shaping scripts allow end user interface to template properties and existing content files which gives control to re-arrange PHM variables without extensive programming. Shaping gives detail to PHM figures and models by altering the [[PHM Extensions|shaping extensions]] both pre-installed and user installed.
+
+<u>'''Shaping Extensions'''</u>
+
+*
+*
+*
+*
+*
+
+|-
+|*[[Enhancement (.eat) ]] || *'''Enhancement''' is the process of progressive improvement of the general features of a PHM model. This may include skin shading, texturizing, aesthetic makeup, pore permeation, light reflection, edit random and stable conditions. Each ''' '' 'condition' '' ''' creates a different outcome for the PHM file, give more flexibility in creating original models and characters.
+
+<u>'''Enhancement Extensions'''</u>
+
+*
+*
+*
+*
+*
+
+|-
+|*[[Loadable Hair Salon (.loh)]] || *'''Loadable Hair''' is any hair scalp or headset that was installed and was not part of the pre-installed hair collection. The Salon is a suite for creating new scalps and permanent headsets for PHM models. Each extension provides users with new properties to edit and manipulate to the desired effect.
+
+<u>'''Loadable Hair Salon'''</u>
+
+*
+*
+*
+*
+*
+
+|-
+|*[[Posing (.pos) ]] || *'''Posing''' is the most logical of the PHM features, it allows nature body range and degree of movement and provides various preset pose settings for general users. Posing also allows new poses to be created, including ''specialized, engaged, low-postured, perfect posture, artificial posture, tantras and super-natural''.
+
+<u>'''Posing'''</u> 
+
+*
+*
+*
+*
+*
+
+|-
+|*[[Attire Collection (.act)]] || *'''Attire Collection''' is the default clothing for the default PHM model(s). The collection may be upgraded with newer clothing and or individual .act files; the Superwikia Alpha ''[[Attire Studio]]'' application is fully compatible with the collection, allowing creation of new ''styles, textiles, accessories, patterns, linings, extensions and setting templates'' to be included into your collection.  
+
+<u>'''Attire Collection'''</u>
+
+*
+*
+*
+*
+*
+
+|-
+|*[[TERO Building (.ter)  ]] || *'''TERO Building''' is an advanced application which auto-loads completed PHM model packages into the [[Superwikia 'Teledeck']] circuit. The TERO system is based upon individual encyclopedic entries which makeup the PHM Superwikia-Archcities background and resume' bank profiles. The application also auto-assigns permanent addresses virtually all other required documentation needed for tourney events.
+
+<u>'''TERO Building'''</u>
+
+*
+*
+*
+*
+*
+
+|-
+|*[[Spawning (spa) ]] || *'''Spawning''' is the instance of creating a brand new PHM without using any of the installed presets or templates. Spawning includes all features of the application and allows saving the finished PHM model(s) in the application's directory file and or or server database. 
+
+<u>'''Spawning'''</u>
+
+*
+*
+*
+*
+*
+
+|-
+|}
+
+==Node Manager Documentation==
+The '''Aja-PHM 'Node Room'''' is an advanced suite for codesmiths to use Pysonuveus scripts to access the Aja-PHM U/I sourcecode. It provides an advanced interface menu for producing and editing Superwikia Alpha extensions and prescriptions and also gives advanced codesmiths an assortment of additional .pza snippets ([[Pizzapy]]) to build up new scripts.
+
+==Dressing Room Documentation==
+==Open Show Room Documentation==
+==Nomenclature Library Documentation==
+
+[[Category:Archcities Runtime (ARELY)]][[Category:Superwikia Alpha Runtime]]
