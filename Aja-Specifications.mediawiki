@@ -1,7 +1,7 @@
 Introduction to {{PAGENAME}} 
 
 ==Boning Room Documentation==
-The '''Aja-PHM 'Boning Room'''' is an organized and executable (O/E) file user interface app suite for the creation of new (PHM) models and or the editing of their material files. The concept and virtualization of PHM files is based upon the skeletal structure and its flexible and versatile joint systems, which provide realistic rendering and animation. Typically, the Boning room is exclusively for PHM files, but exception may be used be codesmiths.
+The '''Aja-PHM 'Boning Room'''' is an organized and executable (O/E) file user interface app suite for the creation of new (PHM) models and or the editing of their material files. The concept and virtualization of PHM files is based upon the skeletal structure and its flexible and versatile joint systems, which provide realistic rendering and animation. Typically, the Boning room is exclusively for PHM files, but exceptions may be used by codesmiths.
 
 ==Room Manager Documentation==
 The '''Aja-PHM 'Room Manager'''' allows two or more suites to be open at once. This is very helpful when building complex scenes and also when merging smaller files into a scene. The Room Manager is even more useful when creating new backgrounds or theme textures, a feature similar to other proprietary graphics applications which generate layered and extensively detailed graphics for 3D content.
