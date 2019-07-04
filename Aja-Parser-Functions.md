@@ -1,6 +1,6 @@
 # Aja Parser Functions
 
-
+**This subject suggests**: [PhilC's 'PZ3Editor'](http://philc.net/PZ3editor.php)
 
 Aja-PHM is built upon a Python core; from which the majority of user interface actions may be accessed to edit the PHM files.
 
