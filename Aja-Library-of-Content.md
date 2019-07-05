@@ -5,5 +5,5 @@ Aja Library of Content
 3. Assets
 4. Prompts and Consoles
 5. Licenses and Certificates
-6. ED-C2 Courses
+6. ED-C2 Semicom Suites
 7. Supervisor Utilities
