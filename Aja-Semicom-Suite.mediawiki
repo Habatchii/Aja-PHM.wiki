@@ -1,0 +1,71 @@
+Aja Semicom Suite
+
+  [[Aja-PHM Semicom Lower Core Servelet: Administration; Secretariat Conduits]]
+  [[Aja-PHM Semicom Lower Core Servelet: Adjunct General; Planned Landmark & Archives-
+  [[Aja-PHM Semicom Lower Core Servelet: Advocation Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Aging & Elderly Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Agriculture & Husbandry Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Ancilliary Management (Homestead Provisions PAM) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Auctions & Bid; Budget Planning Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Breach Media Prevention Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Building & Construction Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Chronological Systems Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Communications (Tele-Commute Systems) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Conventions & Tourists Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Super Corporation Law Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Super Corporation Law; State Operated Entities Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Correctional (holding) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Correctional (training) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Courts; Civil Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Courts; Criminal Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Courts; Domestic Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Downtracing (TERO/Zyragon) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Education; Pre Col Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Education; Finance Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Education; Special Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Elections Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Emergency & Disaster Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Engineering Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Ethics Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Ethinic Bylaws; Urbanization Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Family Counsel (Homestead Management) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Farming Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Farming; Agriculture
+  [[Aja-PHM Semicom Lower Core Servelet: Finance; Business Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Finance; Personal Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Financial Assistance Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Financial Assistance; Emergency Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Health Services; SHI/IHT Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Hydrolics, Electric & Lumanance(HEL) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Industrial; TICS Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Inter-City Operations Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Inter-State Operations Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Inter-Government Operations Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Juvenile Services;(TBA) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Labor (see TLC) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Law; Public Defense Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Law; Enforcement Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Meterological & Telicalogical Systems Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Model Recognition; Quality Utilization Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Planned Parenting Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Population Control (TERO) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Press & Media Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Press & Media; Pro Rata Coverage Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Probate & Concessions; Forfietures Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Technology & Research Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Trade, Labor & Commerce (TLC) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Traffic & Road Safety Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Transportation Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Transportation (Airline Regulation) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Undercare Provision Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Utilities; Water, Energy (also HEL) Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Vital Statistics Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Weapons, Alcohol & Drugs Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Weights, Scales & Measurement Standards Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Wildlife & Environmental Wilderness Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Women Issues Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Youth Services Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Zoning; Development Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Zoning; Housing Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Zoning; Planning Conduits]]-
+  [[Aja-PHM Semicom Lower Core Servelet: Zoning; BAC Code Compliance(Quadradics) Conduits]]-
