@@ -8,7 +8,7 @@ Below is the specification outline for the application and it's methods as suppo
 
 ***
 **Aja Script Components**
-## Aja-PHM Schematic Function
+## Aja-PHM Schematic Functions
 ## Aja-PHM Textural Functions
 ## Aja-PHM Arithmetic Functions
 ## Aja-PHM Parser Functions
