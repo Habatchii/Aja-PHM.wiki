@@ -1,6 +1,6 @@
 # Welcome to the Aja-PHM wiki!!
 ![](https://www.dropbox.com/h?preview=Aja-PHM-Logo-ver2.1.png)
-![Aja-PHM ver.1.0 DVD ](https://www.deviantart.com/habatchii/art/Aja-PHM-DVD-Case-ver1-804375334?ga_submit_new=10%3A1562275527&ga_type=edit&ga_changes=1)
+
 
 **Note**: _This application is written in a CLI accessible language; a Navigator dashboard is needed to execute runtime content._
 
