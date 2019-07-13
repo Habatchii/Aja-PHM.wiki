@@ -8,6 +8,7 @@ The **Aja Hierarchy System** is the default file management layout which contain
 
 Technical orders are proofs compiled and canonized within the Aja-Technical Orders.
 
+![Superwikia 'Nucleus'](http://superwikia.com/alpha_codebase_6.0/aja/File:BADEL_%27Nucleus%27_Bracket_screenshot-2014-10-10-22-56-24.png)
 Based upon Eusedat's Theorem, the token is used for all inline properties including:
 
 1) syntax tokens
