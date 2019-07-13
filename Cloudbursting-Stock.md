@@ -1,6 +1,8 @@
 
 
-![Cloudbursting Stock-Desktop](https://www.deviantart.com/habatchii/art/Cloudbursting-Desktop-567212287)Cloudbursting-Desktop logo. Used for multiple purposes such as identifying PDF files. The image is system reference artwork for the main Cloudbursting Stock 'Desktop' application.
+![Cloudbursting Stock-Desktop](https://www.deviantart.com/habatchii/art/Cloudbursting-Desktop-567212287)
+
+Cloudbursting-Desktop logo. Used for multiple purposes such as identifying PDF files. The image is system reference artwork for the main Cloudbursting Stock 'Desktop' application.
 
 Cloudbursting Desktop is the main browser application for the 'Cloudbursting Stock Runtime Library'. 
 
