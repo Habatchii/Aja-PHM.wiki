@@ -4,7 +4,7 @@
 The **Aja-Technical Orders** include the **Synumeral Tokens** which are used within Nucleus syntax. These tokens define synumemetry property sets and subsets of formula. They provide a correct challenge response (Pass or No Pass) for embarcation and disembarcation within any synumeral formula's beamology. 
 
 The **Technical Reference Documents** (TRD's) are library documents used to deploy Aja-PHM parameters. They are used when performing parser routines and also choreographs tokens during runtime.  
-The **Aja Hierarchy System** is the default file management layout which contains all folders recognized by the Technical Orders. It also is the home of all ED-C2 extension files.
+The **Aja Hierarchy System** is the default file management layout which contains all folders recognized by the Technical Orders. It also host the [Aja-PHM Specifications](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Specifications) and is the home of all ED-C2 extension files.
 
 Technical orders are proofs compiled and canonized within the Aja-Technical Orders.
 
