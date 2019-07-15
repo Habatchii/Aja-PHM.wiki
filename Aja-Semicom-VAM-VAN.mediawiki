@@ -1,14 +1,6 @@
-{| style="float:left; width:70em; border:3px solid #777777; background-color:#101010; margin-bottom:0.2em; margin-left:0.5em; padding:0.2em; font-size:89%; color:#ffffff;"
-|-
-! colspan="14" style="background-color:#303030; font-size:120%; padding:0.2em;" |  [[Image:Wiki.png‎|25px|left]]{{PAGENAME}}[[Image:Superwikia Civic (Front Face).png|25px|right]]
-|- style="text-align:left"
-| colspan="14" style="padding:0.2em;" |<br/>''A {{SITENAME}} article.''
-|-
-|
-----
-----
+VAM-Vendor-Architecture-Network
 
-Welcome to the VAM-Vendor-Architecture-Network wiki# VAM-Vendor-Architecture-Network
+
 The VAM Vendor Architecture Network is a high language mainframe for integrating VHDL/HDL data into a 3D runtime environment. Compared to UML, it uses PHM Supervisors to maintain vendor interfaces (Semicom Suites) to collaborate with cloud based HDL prototyping and refactored semicom component rendering repositories.
 
 SoC Maintenance Instruction Set
