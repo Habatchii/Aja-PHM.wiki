@@ -3,6 +3,8 @@
 
 The **Aja-Technical Orders** include the **Synumeral Tokens** which are used within Nucleus syntax. These tokens define synumemetry property sets and subsets of formula. They provide a correct challenge response (Pass or No Pass) for embarcation and disembarcation within any synumeral formula's beamology. 
 
+The [servelets and architecture maintenance](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Semicom-VAM-VAN#servelets-and-architecture-maintenance) for semicom component certification filings are maintained by the Aja-PHM Labcoat system file. The servelets are runtime files invoked within the Technical Orders. Aja-PHM Labcoat uses industry standards of ASIC based entities to make it's own ‘servelets' to designate specific entities and architecture. These servelets increase the extensibility and preciseness of mounting chipsets and allow for prefab virtualization of all SoC declarations.
+
 The **Technical Reference Documents** (TRD's) are library documents used to deploy Aja-PHM parameters. They are used when performing parser routines and also choreographs tokens during runtime.  
 The **Aja Hierarchy System** is the default file management layout which contains all folders recognized by the Technical Orders. It also host the [Aja-PHM Specifications](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Specifications) and is the home of all ED-C2 extension files.
 
