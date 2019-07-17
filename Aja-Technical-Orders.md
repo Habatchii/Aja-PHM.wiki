@@ -1,7 +1,7 @@
 # Aja-Technical Orders: Tokens and Technical Orders
 
 
-The **Aja-Technical Orders** include the **Synumeral Tokens** which are used within Nucleus syntax. These tokens define synumemetry property sets and subsets of formula. They provide a correct challenge response (Pass or No Pass) for embarcation and disembarcation within any synumeral formula's beamology. 
+The **Aja-Technical Orders** are a collective of chronological entries (or roadmap) of Aja-PHM sourcecode; which include the **Synumeral Tokens** which are used within Nucleus syntax. These tokens define synumemetry property sets and subsets of formula. They provide a correct challenge response (Pass or No Pass) for embarcation and disembarcation within any synumeral formula's beamology. 
 
 The [servelets and architecture maintenance](https://github.com/Habatchii/Aja-PHM/wiki/Aja-Semicom-VAM-VAN#servelets-and-architecture-maintenance) for semicom component certification filings are maintained by the Aja-PHM Labcoat system file. The servelets are runtime files invoked within the Technical Orders. Aja-PHM Labcoat uses industry standards of ASIC based entities to make it's own ‘servelets' to designate specific entities and architecture. These servelets increase the extensibility and preciseness of mounting chipsets and allow for prefab virtualization of all SoC declarations.
 
