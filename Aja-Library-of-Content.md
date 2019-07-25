@@ -1,4 +1,6 @@
 Aja Library of Content
+* Note: (Content may require some assembly. Keys are also required to install.)
+
 
 1. Scripts 
 2. Textures
