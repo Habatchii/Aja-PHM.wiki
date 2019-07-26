@@ -85,7 +85,7 @@ The '''Aja-PHM 'Aesthetic Room'''' is the studio suite for physiognomy and shapi
 *
 
 |-
-|*[[Spawning (spa) ]] || *'''Spawning''' is the instance of creating a brand new PHM without using any of the installed presets or templates. Spawning includes all features of the application and allows saving the finished PHM model(s) in the application's directory file and or or server database. 
+|*[[Spawning (spa) ]] || *'''Spawning''' is the instance of creating a brand new PHM without using any of the installed presets or templates. Spawning includes all features of the application and allows saving the finished PHM model(s) in the application's directory file and or server database. 
 
 <u>'''Spawning'''</u>
 
