@@ -1,7 +1,7 @@
 Aja Semicom Suite
 
   [[Aja-PHM Semicom Suite Core Servelet: Administration; Secretariat Conduits]]
-  [[Aja-PHM Semicom Suite Core Servelet: Adjunct General; Planned Landmark & Archives-
+  [[Aja-PHM Semicom Suite Core Servelet: Adjunct General; Planned Landmark & Archives]]-
   [[Aja-PHM Semicom Suite Core Servelet: Advocation Conduits]]-
   [[Aja-PHM Semicom Suite Core Servelet: Aging & Elderly Conduits]]-
   [[Aja-PHM Semicom Suite Core Servelet: Agriculture & Husbandry Conduits]]-
