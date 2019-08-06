@@ -6,6 +6,6 @@ This page is on topic with all Semicom Business Theme Parks articles.
 ### Semicom Testing Labs
 ### Trade Show Convention Centers
 ### Aeroparks and Autobahns
-### Private Chateaus
+### Private Chateaus and Circles
 ### Limousine Tours
 ### Entertainment Concierge 
