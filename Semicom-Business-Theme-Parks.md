@@ -11,4 +11,4 @@ This page is on topic with all Semicom Business Theme Parks articles.
 ### Entertainment Concierge 
 #### Cloud Cafes
 #### Banking Lounges
-#### 
+#### Recording Studios
