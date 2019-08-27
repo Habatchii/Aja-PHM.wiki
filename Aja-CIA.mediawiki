@@ -126,23 +126,8 @@ padding-top:0.2em; padding-bottom: 0.2em;">{{SITENAME}}- Disclosures</div>
 |-
 
 |}
-|}
 
-{| style="background-color:#F5FFFA; padding:0;" cellpadding="0"
-| style="border:1px solid lightgrey; background-color:white; vertical-align:top; color:#000000; font-size:85%"|
-{| width="100%" cellpadding="0" cellspacing="5" style="vertical-align:top; background-color:lavender; padding:0;"
-! <div style="margin:0; background-color:gray; font-family:sans-serif; font-size:120%; font-weight:normal; border:1px solid lightgrey; text-align:left; padding-left:0.4em; padding-top:0.2em; padding-bottom:0.2em;">''' 
 
-{|border="2" cellpadding="2"; background-color:#A9A9A9; float:left;
-{{Special:Contributors/{{FULLPAGENAME}}}}
-{|border="2" cellpadding="2"; background-color:#A9A9A9; float:left;
-|-
-|*[[{{SITENAME}}: Technical Details|Technical Details]]
-|-
-|*[[{{SITENAME}}: ATI|ATI]]
-|-
-|*[[{{SITENAME}}: Projects|Projects]]
-|-
 
 
 [[Category:Administration_of_this_site]] [[Category:Aja-PHM_Alpha_'Apocolypia']][[Category:Aja-PHM©_Licensing]][[Category:Aja-PHM©_Basis_Management]][[Category:Aja-PHM_'E-Manual']][[Category:Aja-PHM_Codesmith_Reference]]
