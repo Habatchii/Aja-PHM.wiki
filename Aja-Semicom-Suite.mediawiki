@@ -3,7 +3,7 @@ Aja Semicom Suite
 This page is on topic with all Aja Semicom Suite articles. 
 For information on the Aja [[Semicom Business Theme Parks]]; go here. 
 
-Build content for core Aja-PHM Syntax, Testbeds, Applications, Plugins, Libraries, Extensions and Solutions.
+Build content for core Aja-PHM Syntax, Testbeds, Appliances, Plugins, Libraries, Extensions and Solutions.
 
   [[Aja-PHM Semicom Suite Core Servelet: Administration; Secretariat Conduits]]-
   [[Aja-PHM Semicom Suite Core Servelet: Adjunct General; Planned Landmark & Archives]]-
