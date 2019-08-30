@@ -2,7 +2,7 @@
 
 * **This subject suggests**: [PhilC's 'PZ3Editor'](http://philc.net/PZ3editor.php)
 * **For HDL detailing and tuning**: [KiCAD](http://kicad-pcb.org/) 
-* **For VHDL conversion for Aja-PHM: [ShareCAD](http://sharecad.org)
+* **For VHDL conversion for DXF: [ShareCAD](http://sharecad.org)
 
 Aja-PHM is built upon a Python core; from which the majority of user interface actions may be accessed to edit the PHM files.
 
