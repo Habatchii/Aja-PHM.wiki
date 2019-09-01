@@ -9,7 +9,7 @@ This is the Aja-Emecii start page.
 ! colspan="2" style="background-color: #303030; padding:0em;" |  Basic Nativity Data
 |-
 | style="width:50%" | '''Set Date:'''
-| style="width:50%" | 7.02.08
+| style="width:50%" | 9.01.19
 |-
 | '''Special Effects:'''
 | PHM Virtual Supervisor
