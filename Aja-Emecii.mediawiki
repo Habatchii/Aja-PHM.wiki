@@ -4,7 +4,7 @@ This is the Aja-Emecii start page.
 |-
 ! colspan="2" style="background-color:#303030; font-size:120%; padding:0.5em;" | SuperWikia Digital Domain
 |- style="text-align:center"
-| colspan="2" style="padding:0.5em;" | [[image:wiki.png|100px]]<br/>''Aja-Emecii''
+| colspan="2" style="padding:0.5em;" | [[image:wiki.png|center|100px]]<br/>''Aja-Emecii''
 |-
 ! colspan="2" style="background-color: #303030; padding:0em;" |  Basic Nativity Data
 |-
