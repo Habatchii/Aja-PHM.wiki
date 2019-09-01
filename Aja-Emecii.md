@@ -1,1 +1,0 @@
-This is the Aja-Emecii start page.

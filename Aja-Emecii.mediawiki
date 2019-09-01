@@ -1,0 +1,36 @@
+This is the Aja-Emecii start page.
+
+{| style="float:right; width:22em; border:3px solid #888; background-color:#505050; margin-bottom:0.5em; margin-left:1em; padding:0.2em; font-size:89%; color:white;"
+|-
+! colspan="2" style="background-color:#303030; font-size:120%; padding:0.5em;" | SuperWikia Digital Domain
+|- style="text-align:center"
+| colspan="2" style="padding:0.5em;" | [[image:wiki.png|100px]]<br/>''Aja-Emecii''
+|-
+! colspan="2" style="background-color: #303030; padding:0em;" |  Basic Nativity Data
+|-
+| style="width:50%" | '''Set Date:'''
+| style="width:50%" | 7.02.08
+|-
+| '''Special Effects:'''
+| PHM Virtual Supervisor
+|-
+| '''Trade Name:'''
+| 'Aja-Emecii for Aja-PHM Semicom'
+|-
+| '''Product Version:'''
+| 1.0/2.0
+|-
+| '''Licensee:'''
+| Cloudbursting Stock, Inc
+|-
+| '''Exhibits:'''
+| SuperWikia 'System Reference- Artwork'; SuperWikia 'Solosphere Recognition System'
+|-
+| '''Software Operating System:'''
+| WIN 10, LinuxMint-Cinnamon
+|-
+| '''SuperWikia SPI Link:'''
+| [[SuperWikia 'Software Program ID Directory'|Aja-Emecii]]
+|-
+
+|}
