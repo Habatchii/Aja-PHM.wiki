@@ -6,6 +6,14 @@ This page is on topic with all Aja Semicom Suite articles.
 
 Build content for core Aja-PHM Syntax, Testbeds, Appliances, Plugins, Libraries, Extensions and Solutions.
 
+==Aja-PHM Syntax==
+==Aja-PHM Testbeds==
+==Aja-PHM Appliances==
+==Aja-PHM Plugins==
+==Aja-PHM Libraries==
+==Aja-PHM Extensions==
+==Aja-PHM Solutions==
+
   *[[Semicom Suite: Administration; Secretariat Dashboards]]-
   *[[Semicom Suite: Adjunct General; Planned Landmark & Archives Dashboards]]-
   *[[Semicom Suite: Advocation Dashboards]]-
